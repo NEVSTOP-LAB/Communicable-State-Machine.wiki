@@ -1,7 +1,8 @@
-Welcome to the JKISM++ wiki!
+# **This Wiki is still under construction. **
 
-_**This Wiki is still under construction. **_ 
+Welcome to the JKISM++ wiki!
 
 **JKISM++**: LabVIEW Application Framework extended from JKI State Machine(JKISM).
 
-![image](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/assets/8196752/fa61cb1b-cbd1-4356-8dee-80d916045bb6)
+![image](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/assets/8196752/099755b0-7b6c-40ac-8813-a694e648a770)
+
