@@ -8,7 +8,7 @@
 
 ## Tool
 
-1. JKI State Editor
+1. [JKI State Machine Editor](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus-Plus/wiki/JKI-State-Editor)
 2. JKISM++ State Dashoard
 3. JKISM++ State Running Log
 4. JKISM++ State Table
