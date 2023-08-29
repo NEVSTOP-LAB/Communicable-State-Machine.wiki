@@ -1,4 +1,4 @@
-# JKISM++
+# [JKISM++](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/Home)
 
 ## 基础
 
