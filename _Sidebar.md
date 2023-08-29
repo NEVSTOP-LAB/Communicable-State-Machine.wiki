@@ -1,10 +1,16 @@
 # JKISM++
 
-## Mode
+## 基础
 
-1. [As QMH](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-QMH)
-2. [As RPC](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-RPC)
-3. [As Worker](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-Worker)
+1. [基本概念](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/基础概念-缩写)
+2. [同步调用](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/同步调用)
+3. [异步调用](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/异步调用)
+
+## 模式
+
+1. [消息机制模式](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-QMH)
+2. [远程调用模式](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-RPC)
+3. [协作者模式](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/As-Worker)
 
 ## Tool
 
