@@ -5,6 +5,7 @@
 1. [基本概念](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/基础概念-缩写)
 2. [同步调用](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/同步调用)
 3. [异步调用](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/异步调用)
+4. [状态订阅](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/wiki/状态订阅)
 
 ## 模式
 
