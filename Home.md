@@ -1,14 +1,14 @@
 # **This Wiki is still under construction. **
 
-Welcome to the JKISM++ wiki!
+Welcome to the CSM wiki!
 
-**JKISM++**: LabVIEW Application Framework extended from JKI State Machine(JKISM).
+**CSM**: LabVIEW Application Framework extended from JKI State Machine(JKI-SM).
 
-### JKSM vs JKI SMO vs JKISM++
+### JKI-SM vs JKI SMO vs CSM
 
-* JKISM 是一个单功能开发的模板，用于开发某个界面或功能，不是程序框架；
-* JKISMO 是 JKI 基于 JKISM + OOP 设计的程序框架
-* JKISM++ 是根据 JKISM 拓展的编程框架，依然延续 JKISM 没有类的设计，通过添加一些新的字符串规则，实现不同 JKISM 之间的消息交互
+* JKI-SM 是一个单功能开发的模板，用于开发某个界面或功能，不是程序框架；
+* CSMO 是 JKI 基于 JKI-SM + OOP 设计的程序框架
+* CSM 是根据 JKI-SM 拓展的编程框架，依然延续 JKI-SM 没有类的设计，通过添加一些新的字符串规则，实现不同模块之间的消息交互
 
-![image](https://github.com/NEVSTOP-LAB/JKI-State-Machine-Plus/assets/8196752/099755b0-7b6c-40ac-8813-a694e648a770)
+![image](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/assets/8196752/099755b0-7b6c-40ac-8813-a694e648a770)
 
