@@ -32,5 +32,5 @@
     // Another comment line
 
 ```
-
 可参考范例 ***/Example/2. Caller is CSM Scenario***.
+![img](img/../_img/slides/Baisic-2.Call%20in%20CSM%20Framework(CN).png)
