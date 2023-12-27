@@ -1,5 +1,3 @@
-## Use CSM as application framework Scenario
-
 In this scenario, inter-module communication solely relies on message string queue operations. You can generate a Message string using the "**Build Message with Arguments++.vi**" function. Alternatively, if you are familiar with the rules, you can directly utilize message description strings.
 
 ```
