@@ -2,7 +2,6 @@ In this scenario, inter-module communication solely relies on message string que
 
 ```
 #CSM State Syntax
-
     // Local Message Example
     DoSth: DoA >> Arguments
 
