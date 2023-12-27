@@ -11,10 +11,18 @@
 
 ## CSM Basics
 
-1. [\[EN\]](./Basic-1.Create%20Resueable%20CSM%20Module.md)[\[CN\]](./Basic-1.Create%20Resueable%20CSM%20Module.md) Create Reuseable Modules
-2. [\[En\]](./Basic-2.Use%20CSM%20as%20application%20framework.md) Use CSM as application framework Scenario
-3. [\[En\]](./Basic-3.Reuse%20CSM%20Module%20in%20another%20Application%20Framework.md) Reuse CSM Module in another Application Framework
-4. [\[En\]](./Basic-4.CSM%20Arguments%20Support.md) CSM Arguments Support
+1. Create Reuseable Modules
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-1.Create-Resueable-CSM-Module(EN))|
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-1.Create-Resueable-CSM-Module(CN))
+2. Use CSM as application framework Scenarios
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-2.Use-CSM-as-application-framework(EN))|
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-2.Use-CSM-as-application-framework(CN))
+3. Reuse CSM Module in another Application Framework
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-3.Reuse-CSM-Module-in-another-Application-Framework(EN))|
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-3.Reuse-CSM-Module-in-another-Application-Framework(CN))
+4. CSM Arguments Support
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-4.CSM-Arguments-Support(EN))|
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-4.CSM-Arguments-Support(CN))
 
 ## CSM Advanced Features
 
