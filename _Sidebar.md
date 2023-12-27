@@ -24,11 +24,17 @@
    [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-4.CSM-Arguments) |
    [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Basic-4.CSM%E7%9A%84%E5%8F%82%E6%95%B0)
 
-## CSM Advanced Features
+## CSM Advanced
 
-1. [协作者模式](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Adv-1.As-Worker)
-2. [责任链模式](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Adv-2.As-Chain)
-3. [内置的错误处理机制](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Adv-3.Built-in-Error-Handling)
+1. Worker Mode
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-1.Worker-Mode) |
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-1.%E5%B7%A5%E4%BD%9C%E8%80%85%E6%A8%A1%E5%BC%8F)
+2. Chain Mode
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-2.Chain-Mode) |
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-2.%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F)
+3. Worker Mode
+   [English](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-3.Built-in-Error-Handling) |
+   [中文](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/Advanced-3.%E5%86%85%E7%BD%AE%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86%E6%9C%BA%E5%88%B6)
 
 ## CSM 应用场景
 1. [消息机制模式](https://github.com/NEVSTOP-LAB/Communicable-State-Machine/wiki/As-QMH)
